@@ -1,0 +1,1 @@
+../../schema-registry/licenses/LICENSE-jersey-common-2.19.txt
